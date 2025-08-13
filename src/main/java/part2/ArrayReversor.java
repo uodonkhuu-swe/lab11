@@ -1,12 +1,11 @@
 package part2;
 
-import part1.ArrayFlattener;
 
 public class ArrayReversor {
     private ArrayFlattener flattener;
 
-    public ArrayReversor() {
-        this.flattener = new ArrayFlattener();
+    public ArrayReversor(ArrayFlattener flattener) {
+        this.flattener = flattener;
     }
 
     public int[] reverseArray(int[][] array) {
